@@ -92,7 +92,7 @@ Insurance_Claim_Prediction_Portal/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Bhautik32/Insurance-Claim-Prediction-Portal.git
 cd Insurance_Claim_Prediction_Portal
 ```
 
